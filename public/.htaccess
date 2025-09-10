@@ -1,0 +1,5 @@
+# Enable RewriteEngine
+RewriteEngine On
+
+# Set custom 404 page
+ErrorDocument 404 /ebrew-cafe/public/404.php
